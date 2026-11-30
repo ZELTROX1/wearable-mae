@@ -1,0 +1,164 @@
+{
+ "BMI_categories": {
+  "kind": "ordinal",
+  "n_train": 35,
+  "n_test": 22,
+  "xgb_summary": 0.1786103679908797,
+  "probe_summary": 0.33128391686757225,
+  "probe_pretrained": 0.15915775365523935,
+  "probe_random_init": 0.2988628929748383
+ },
+ "BMI_values": {
+  "kind": "continuous",
+  "n_train": 35,
+  "n_test": 22,
+  "xgb_summary": 0.41448141205357,
+  "probe_summary": 0.4938203609502625,
+  "probe_pretrained": 0.48785820848830824,
+  "probe_random_init": 0.48041559242578974
+ },
+ "BiologicalSex": {
+  "kind": "binary",
+  "n_train": 44,
+  "n_test": 28,
+  "xgb_summary": 0.8492101230546611,
+  "probe_summary": 0.797883769096728,
+  "probe_pretrained": 0.8468204159738784,
+  "probe_random_init": 0.8891280895335951
+ },
+ "CAD": {
+  "kind": "binary",
+  "n_train": 30,
+  "n_test": 21,
+  "xgb_summary": 0.047619047619047616,
+  "probe_summary": 0.1111111111111111,
+  "probe_pretrained": 0.16666666666666666,
+  "probe_random_init": 0.08333333333333333
+ },
+ "GoSleepTime_categories": {
+  "kind": "ordinal",
+  "n_train": 34,
+  "n_test": 21,
+  "xgb_summary": -0.004100940704209375,
+  "probe_summary": -0.25562530389571764,
+  "probe_pretrained": 0.2467399323699307,
+  "probe_random_init": 0.09363814607944738
+ },
+ "Hypertension": {
+  "kind": "binary",
+  "n_train": 17,
+  "n_test": 11,
+  "xgb_summary": 0.6274170274170274,
+  "probe_summary": 0.5566326530612244,
+  "probe_pretrained": 0.5659090909090909,
+  "probe_random_init": 0.5304421768707483
+ },
+ "WakeUpTime_categories": {
+  "kind": "ordinal",
+  "n_train": 34,
+  "n_test": 20,
+  "xgb_summary": -0.08247559001714408,
+  "probe_summary": -0.15363100101232724,
+  "probe_pretrained": 0.22155207514409295,
+  "probe_random_init": 0.1698026853294143
+ },
+ "WeightKilograms": {
+  "kind": "continuous",
+  "n_train": 35,
+  "n_test": 22,
+  "xgb_summary": 0.43925678877188823,
+  "probe_summary": 0.29399888047389283,
+  "probe_pretrained": 0.3364504189990458,
+  "probe_random_init": 0.33500351382599963
+ },
+ "age": {
+  "kind": "continuous",
+  "n_train": 46,
+  "n_test": 28,
+  "xgb_summary": -0.1880249779815555,
+  "probe_summary": 0.059781087500770734,
+  "probe_pretrained": -0.13664091060808942,
+  "probe_random_init": -0.1799543188419504
+ },
+ "cardiovascular_disease": {
+  "kind": "binary",
+  "n_train": 30,
+  "n_test": 21,
+  "xgb_summary": 0.5625,
+  "probe_summary": 0.14761904761904762,
+  "probe_pretrained": 0.5526315789473684,
+  "probe_random_init": 0.55
+ },
+ "feel_worthwhile1": {
+  "kind": "ordinal",
+  "n_train": 24,
+  "n_test": 16,
+  "xgb_summary": -0.6535798111922798,
+  "probe_summary": -0.1484632991481158,
+  "probe_pretrained": 0.16894099558233866,
+  "probe_random_init": 0.48293234090708936
+ },
+ "feel_worthwhile2": {
+  "kind": "ordinal",
+  "n_train": 24,
+  "n_test": 16,
+  "xgb_summary": -0.2062920408646283,
+  "probe_summary": 0.13012267192999633,
+  "probe_pretrained": 0.4887534506638886,
+  "probe_random_init": 0.26976651497682164
+ },
+ "feel_worthwhile3": {
+  "kind": "ordinal",
+  "n_train": 21,
+  "n_test": 15,
+  "xgb_summary": 0.2804190198823,
+  "probe_summary": 0.05746291391030738,
+  "probe_pretrained": 0.15400060927962378,
+  "probe_random_init": 0.16549319206168525
+ },
+ "satisfiedwith_life": {
+  "kind": "ordinal",
+  "n_train": 24,
+  "n_test": 16,
+  "xgb_summary": 0.08629409583559434,
+  "probe_summary": 0.1887683346403626,
+  "probe_pretrained": 0.3523675579953435,
+  "probe_random_init": 0.1330367310798746
+ },
+ "sleep_diagnosis1": {
+  "kind": "binary",
+  "n_train": 33,
+  "n_test": 22,
+  "xgb_summary": 0.6463675213675213,
+  "probe_summary": 0.6062409812409812,
+  "probe_pretrained": 0.42708737341090275,
+  "probe_random_init": 0.40852591036414565
+ },
+ "sleep_time_categories": {
+  "kind": "ordinal",
+  "n_train": 27,
+  "n_test": 19,
+  "xgb_summary": -0.007748751900686215,
+  "probe_summary": -0.42714994852532756,
+  "probe_pretrained": -0.35256821148122275,
+  "probe_random_init": -0.27701788044953213
+ },
+ "vigorous_act": {
+  "kind": "continuous",
+  "n_train": 27,
+  "n_test": 19,
+  "xgb_summary": 0.5272443700763395,
+  "probe_summary": 0.5075280937126186,
+  "probe_pretrained": -0.025300079094990196,
+  "probe_random_init": 0.30417527789765353
+ },
+ "work": {
+  "kind": "binary",
+  "n_train": 27,
+  "n_test": 19,
+  "xgb_summary": 0.9496438259596154,
+  "probe_summary": 0.8717410642333242,
+  "probe_pretrained": 0.9091900205058099,
+  "probe_random_init": 0.9185954785954785
+ }
+}
